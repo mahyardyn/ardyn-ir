@@ -1,0 +1,30 @@
+{
+  "name": "ardyn-ir",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal website and portfolio for Mahyar Dayani (ardyn.ir)",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && html-minifier-terser --collapse-whitespace --remove-comments --minify-css true --minify-js true -o dist/index.html dist/index.html && terser dist/assets/ambient-audio.js -c passes=3 -m -o dist/assets/ambient-audio.js && terser dist/assets/liquid-wave.js -c passes=3 -m -o dist/assets/liquid-wave.js",
+    "preview": "astro preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mahyardyn/ardyn-ir.git"
+  },
+  "author": "Mahyar Dayani",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/mahyardyn/ardyn-ir/issues"
+  },
+  "homepage": "https://github.com/mahyardyn/ardyn-ir#readme",
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.13",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "html-minifier-terser": "^7.2.0"
+  }
+}

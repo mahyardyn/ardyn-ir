@@ -1,0 +1,22 @@
+# === Dependencies ===
+node_modules/
+
+# === Build Output ===
+dist/
+
+# === Runtime & Cache ===
+.astro/
+
+# === Environment & Secrets ===
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# === OS Artifacts ===
+.DS_Store
+Thumbs.db

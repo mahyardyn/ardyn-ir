@@ -1,0 +1,13 @@
+# Auto-detect text files and normalize line endings
+* text=auto
+
+# Binary assets
+*.woff2 binary
+*.png binary
+*.ico binary
+
+# Lockfiles
+*-lock.json -diff
+
+# Archive exports
+.github/ export-ignore
