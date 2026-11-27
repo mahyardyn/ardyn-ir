@@ -1,0 +1,25 @@
+<div
+  id="liquid-wave-container"
+  class="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
+  aria-hidden="true"
+>
+  <canvas
+    id="liquid-wave-canvas"
+    class="block h-full w-full"
+    data-mouse-force="20"
+    data-cursor-size="100"
+    data-is-viscous="false"
+    data-viscous="30"
+    data-iterations-viscous="32"
+    data-iterations-poisson="16"
+    data-dt="0.014"
+    data-bfecc="true"
+    data-resolution="0.5"
+    data-is-bounce="false"
+    data-auto-demo="true"
+    data-auto-speed="0.5"
+    data-auto-intensity="2.2"
+  ></canvas>
+</div>
+
+<script type="module" src="/assets/liquid-wave.js" fetchpriority="low"></script>
