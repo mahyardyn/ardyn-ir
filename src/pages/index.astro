@@ -1,0 +1,308 @@
+---
+import '../styles/global.css';
+import LiquidWave from '../components/LiquidWave.astro';
+import ClickSparks from '../components/ClickSparks.astro';
+import AmbientAudio from '../components/AmbientAudio.astro';
+
+const year = new Date().getFullYear();
+
+const personSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Mahyar Dayani',
+  url: 'https://ardyn.ir/',
+  jobTitle: 'Software & Systems Developer',
+  sameAs: ['https://github.com/mahyardyn'],
+};
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta
+      name="description"
+      content="Mahyar Dayani — Software & Systems Developer. Building fast web & cross-platform apps, open-source tools, and server infrastructure."
+    />
+    <meta name="author" content="Mahyar Dayani" />
+    <meta name="theme-color" content="#181817" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Mahyar Dayani — Software &amp; Systems Developer</title>
+
+    <link
+      rel="preload"
+      href="/assets/oxanium-variable.woff2"
+      as="font"
+      type="font/woff2"
+      fetchpriority="high"
+      crossorigin="anonymous"
+    />
+
+    <link rel="canonical" href="https://ardyn.ir/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="sitemap" href="/sitemap.xml" />
+
+    <script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
+  </head>
+
+  <body>
+    <LiquidWave />
+    <ClickSparks />
+    <AmbientAudio />
+
+    <header class="grid grid-cols-3 items-center py-4">
+      <div class="flex items-center gap-2" aria-hidden="true">
+        <span class="h-2.5 w-2.5 rounded-full bg-[#3f6c50]"></span>
+        <span class="h-2.5 w-2.5 rounded-full bg-[#ceb288]"></span>
+        <span class="h-2.5 w-2.5 rounded-full bg-[#ff6d50]"></span>
+        <span class="h-2.5 w-2.5 rounded-full bg-[#4f7e9b]"></span>
+      </div>
+      <div class="text-center leading-tight">
+        <div class="text-sm font-bold tracking-widest text-[#ceb288]">ARDYN.IR</div>
+        <div class="whitespace-nowrap text-[9px] tracking-[0.12em] text-[#e1dacd]/65 min-[380px]:text-[10px] min-[380px]:tracking-[0.2em]">
+          MAHY<span class="font-semibold text-[#ceb288]">AR</span> <span class="font-semibold text-[#ceb288]">D</span>A<span class="font-semibold text-[#ceb288]">Y</span>A<span class="font-semibold text-[#ceb288]">N</span>I
+        </div>
+      </div>
+      <div class="flex items-center justify-end gap-3">
+        <span
+          id="audio-unlock-hint"
+          class="pointer-events-none hidden whitespace-nowrap font-mono text-[10px] tracking-wider text-[#9c9488] transition-opacity duration-300 sm:inline"
+          aria-hidden="true"
+        >
+          Click for sound
+        </span>
+        <button
+          id="ambient-audio-toggle"
+          type="button"
+          class="wave-toggle focus-ring group relative inline-flex items-center justify-center !no-underline"
+          aria-label="Mute sound"
+          aria-pressed="true"
+        >
+          <span
+            class="pointer-events-none absolute -bottom-7 right-0 whitespace-nowrap rounded bg-[#141413]/90 px-2 py-0.5 font-mono text-[10px] text-[var(--color-fg-muted)] opacity-0 transition-opacity duration-200 group-hover:opacity-100 group-focus-visible:opacity-100"
+          >
+            Sound On
+          </span>
+        </button>
+        <button
+          id="liquid-wave-toggle"
+          type="button"
+          class="wave-toggle focus-ring group relative inline-flex items-center justify-center !no-underline"
+          aria-label="Pause background"
+        >
+          <span
+            id="wave-tooltip"
+            class="pointer-events-none absolute -bottom-7 right-0 whitespace-nowrap rounded bg-[#141413]/90 px-2 py-0.5 font-mono text-[10px] text-[var(--color-fg-muted)] opacity-0 transition-opacity duration-200 group-hover:opacity-100 group-focus-visible:opacity-100"
+          >
+            Pause
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content" class="flex flex-1 items-center py-8">
+      <div class="grid w-full grid-cols-1 items-center gap-10 md:grid-cols-12">
+        <div class="space-y-6 md:col-span-8">
+          <div>
+            <p class="mb-2 whitespace-nowrap font-mono text-[9.5px] uppercase tracking-[0.14em] text-[var(--color-fg-muted)] min-[400px]:text-[11px] min-[400px]:tracking-[0.25em]">
+              // Code &middot; Open Source &middot; Performance
+            </p>
+            <p class="text-2xl font-bold text-[#ceb288]">Mahyar Dayani,</p>
+            <h1 class="mt-2 text-[clamp(1.75rem,7.6vw,3rem)] font-bold uppercase tracking-tight text-[#e1dacd] sm:text-5xl lg:text-[3.4rem]">
+              <span class="min-[350px]:whitespace-nowrap">Software <span class="text-accent font-normal">&amp;</span> Systems</span>
+              Developer.
+            </h1>
+          </div>
+
+          <p class="text-intro max-w-2xl">
+            I build
+            <span class="text-[#e1dacd] underline decoration-[#ceb288]/40 underline-offset-4 sm:whitespace-nowrap">fast web &amp; cross-platform apps</span>,
+            open-source tools, and the infrastructure behind them. My focus is
+            <span class="whitespace-nowrap text-[#e1dacd] underline decoration-[#ceb288]/40 underline-offset-4">clean architecture</span>,
+            zero-bloat performance, and shipping reliable software with an
+            <span class="whitespace-nowrap text-[#e1dacd] underline decoration-[#ceb288]/40 underline-offset-4">AI-first workflow</span>.
+          </p>
+
+          <nav aria-label="Social" class="flex flex-wrap items-center gap-6">
+            <a
+              href="https://github.com/mahyardyn"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link focus-ring group relative"
+              aria-label="Mahyar Dayani on GitHub (opens in a new tab)"
+            >
+              <svg width="48" height="48" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                <path d="M208.31,75.68A59.78,59.78,0,0,0,202.93,28,8,8,0,0,0,196,24a59.75,59.75,0,0,0-48,24H124A59.75,59.75,0,0,0,76,24a8,8,0,0,0-6.93,4,59.78,59.78,0,0,0-5.38,47.68A58.14,58.14,0,0,0,56,104v8a56.06,56.06,0,0,0,48.44,55.47A39.8,39.8,0,0,0,96,192v8H72a24,24,0,0,1-24-24A40,40,0,0,0,8,136a8,8,0,0,0,0,16,24,24,0,0,1,24,24,40,40,0,0,0,40,40H96v16a8,8,0,0,0,16,0V192a24,24,0,0,1,48,0v40a8,8,0,0,0,16,0V192a39.8,39.8,0,0,0-8.44-24.53A56.06,56.06,0,0,0,216,112v-8A58.14,58.14,0,0,0,208.31,75.68ZM200,112a40,40,0,0,1-40,40H112a40,40,0,0,1-40-40v-8a41.74,41.74,0,0,1,6.9-22.48A8,8,0,0,0,80,73.83a43.81,43.81,0,0,1,.79-33.58,43.88,43.88,0,0,1,32.32,20.06A8,8,0,0,0,119.82,64h32.35a8,8,0,0,0,6.74-3.69,43.87,43.87,0,0,1,32.32-20.06A43.81,43.81,0,0,1,192,73.83a8.09,8.09,0,0,0,1,7.65A41.72,41.72,0,0,1,200,104Z" />
+              </svg>
+              <span class="pointer-events-none absolute -bottom-7 left-1/2 -translate-x-1/2 whitespace-nowrap rounded bg-[#141413]/90 px-2 py-0.5 font-mono text-[10px] text-[var(--color-fg-muted)] opacity-0 transition-opacity duration-200 group-hover:opacity-100 group-focus-visible:opacity-100">
+                GitHub
+              </span>
+            </a>
+
+            <div class="relative inline-flex items-center">
+              <a
+                id="email-link"
+                href="mailto:hi@ardyn.ir"
+                data-email="hi@ardyn.ir"
+                class="social-link focus-ring group relative"
+                aria-label="Copy email address hi@ardyn.ir"
+              >
+                <svg width="48" height="48" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                  <path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48Zm-96,85.15L52.57,64H203.43ZM98.71,128,40,181.81V74.19Zm11.84,10.85,12,11.05a8,8,0,0,0,10.82,0l12-11.05,58,53.15H52.57ZM157.29,128,216,74.18V181.82Z" />
+                </svg>
+                <span class="pointer-events-none absolute -bottom-7 left-1/2 -translate-x-1/2 whitespace-nowrap rounded bg-[#141413]/90 px-2 py-0.5 font-mono text-[10px] text-[var(--color-fg-muted)] opacity-0 transition-opacity duration-200 group-hover:opacity-100 group-focus-visible:opacity-100">
+                  Copy Email
+                </span>
+              </a>
+              <span
+                id="email-copied"
+                role="status"
+                aria-live="polite"
+                class="pointer-events-none ml-2 text-xs text-[var(--color-accent)] opacity-0 transition-opacity duration-200"
+              >
+                Copied &check;
+              </span>
+            </div>
+          </nav>
+        </div>
+
+        <div class="flex justify-center md:col-span-4">
+          <canvas id="sphere-canvas" width="300" height="300" class="cursor-pointer" aria-hidden="true"></canvas>
+        </div>
+      </div>
+    </main>
+
+    <footer class="py-4 text-xs text-[var(--color-fg-muted)]">
+      &copy; 2021&ndash;<span id="current-year">{Math.max(2026, year)}</span> Mahyar Dayani. All rights reserved.
+    </footer>
+
+    <script>
+      (() => {
+        // Dynamic copyright year (2021–current, min 2026)
+        const yearEl = document.getElementById('current-year');
+        if (yearEl) {
+          yearEl.textContent = String(Math.max(2026, new Date().getFullYear()));
+        }
+
+        // Sync Pause/Play icon with liquid-wave-toggle state (liquid-wave.js overwrites textContent)
+        (() => {
+          const toggleBtn = document.getElementById('liquid-wave-toggle');
+          const pauseSvg = '<svg width="18" height="18" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M200,32H152a16,16,0,0,0-16,16V208a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V48A16,16,0,0,0,200,32Zm0,176H152V48h48ZM104,32H56A16,16,0,0,0,40,48V208a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V48A16,16,0,0,0,104,32Zm0,176H56V48h48Z"/></svg>';
+          const playSvg = '<svg width="18" height="18" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M232.4,114.49,88.32,26.35a16,16,0,0,0-16.2-.3A15.86,15.86,0,0,0,64,39.87V216.13A15.94,15.94,0,0,0,80,232a16.07,16.07,0,0,0,8.36-2.35L232.4,141.51a15.81,15.81,0,0,0,0-27ZM80,215.94V40l143.83,88Z"/></svg>';
+          if (toggleBtn) {
+            let isPaused = false;
+            const observer = new MutationObserver(() => syncIcon());
+            const syncIcon = () => {
+              observer.disconnect();
+              const txt = (toggleBtn.textContent || '').toLowerCase();
+              if (txt.includes('resume')) isPaused = true;
+              else if (txt.includes('pause')) isPaused = false;
+              const label = isPaused ? 'Play' : 'Pause';
+              toggleBtn.setAttribute('aria-label', `${label} background`);
+              toggleBtn.innerHTML = `${isPaused ? playSvg : pauseSvg}<span class="pointer-events-none absolute -bottom-7 right-0 whitespace-nowrap rounded bg-[#141413]/90 px-2 py-0.5 font-mono text-[10px] text-[var(--color-fg-muted)] opacity-0 transition-opacity duration-200 group-hover:opacity-100 group-focus-visible:opacity-100">${label}</span>`;
+              observer.observe(toggleBtn, {
+                childList: true,
+                characterData: true,
+                subtree: true,
+              });
+            };
+            toggleBtn.addEventListener('click', () => {
+              isPaused = !isPaused;
+            });
+            syncIcon();
+          }
+        })();
+
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const finePointer = window.matchMedia('(pointer: fine)').matches;
+
+        // Magnetic hover on social links
+        if (!reducedMotion && finePointer) {
+          document.querySelectorAll<HTMLElement>('.social-link').forEach((el) => {
+            el.addEventListener('pointermove', (e) => {
+              const rect = el.getBoundingClientRect();
+              const dx = ((e.clientX - rect.left) / rect.width - 0.5) * 12;
+              const dy = ((e.clientY - rect.top) / rect.height - 0.5) * 12;
+              el.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0)`;
+            });
+            el.addEventListener('pointerleave', () => {
+              el.style.transform = '';
+            });
+          });
+        }
+
+        // One-click email copy
+        const emailLink = document.getElementById('email-link') as HTMLAnchorElement | null;
+        const copiedBadge = document.getElementById('email-copied');
+        let copyTimer: number | undefined;
+        if (emailLink && copiedBadge) {
+          emailLink.addEventListener('click', async (e) => {
+            const email = emailLink.dataset.email || 'hi@ardyn.ir';
+            if (!navigator.clipboard) return;
+            e.preventDefault();
+            try {
+              await navigator.clipboard.writeText(email);
+              copiedBadge.style.opacity = '1';
+              window.clearTimeout(copyTimer);
+              copyTimer = window.setTimeout(() => {
+                copiedBadge.style.opacity = '0';
+              }, 1600);
+            } catch {
+              window.location.href = `mailto:${email}`;
+            }
+          });
+        }
+
+        // 3D Particle Sphere
+        const canvas = document.getElementById('sphere-canvas') as HTMLCanvasElement | null;
+        const ctx = canvas?.getContext('2d');
+        if (canvas && ctx) {
+          const colors = ['#3f6c50', '#ceb288', '#ff6d50', '#4f7e9b'];
+          const pts: Array<{ x: number; y: number; z: number; c: string }> = [];
+          const n = 90;
+          const golden = Math.PI * (3 - Math.sqrt(5));
+          for (let i = 0; i < n; i++) {
+            const y = 1 - (i / (n - 1)) * 2;
+            const r = Math.sqrt(1 - y * y);
+            const theta = golden * i;
+            pts.push({ x: Math.cos(theta) * r, y, z: Math.sin(theta) * r, c: colors[i % colors.length] });
+          }
+          let angle = 0;
+          let speed = reducedMotion ? 0 : 0.008;
+          if (!reducedMotion) {
+            canvas.addEventListener('pointerenter', () => { speed = 0.025; });
+            canvas.addEventListener('pointerleave', () => { speed = 0.008; });
+          }
+          function render() {
+            if (!ctx || !canvas) return;
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            angle += speed;
+            const cos = Math.cos(angle);
+            const sin = Math.sin(angle);
+            for (const p of pts) {
+              const x1 = p.x * cos - p.z * sin;
+              const z1 = p.z * cos + p.x * sin;
+              const scale = 220 / (220 - z1 * 90);
+              ctx.globalAlpha = Math.max(0.15, (z1 + 1) * 0.5);
+              ctx.fillStyle = p.c;
+              ctx.beginPath();
+              ctx.arc(150 + x1 * 105 * scale, 150 + p.y * 105 * scale, 2.2 * scale, 0, Math.PI * 2);
+              ctx.fill();
+            }
+            ctx.globalAlpha = 1;
+            if (!reducedMotion) requestAnimationFrame(render);
+          }
+          render();
+        }
+      })();
+    </script>
+  </body>
+</html>
